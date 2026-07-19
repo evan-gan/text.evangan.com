@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/api/serve?slug=index" },
+    { "source": "/:slug", "destination": "/api/serve?slug=:slug" }
+  ]
+}
